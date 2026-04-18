@@ -31,7 +31,7 @@
     "@types/react-helmet": "^6.1.7",
     "@types/serve-static": "^1.15.3",
     "@vercel/og": "^0.5.20",
-    "bun": "^1.0.14",
+    "bun": "^1.1.40",
     "bun-types": "^1.0.6",
     "globby": "^13.2.2",
     "react": "^18.2.0",
